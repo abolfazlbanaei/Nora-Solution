@@ -1,0 +1,222 @@
+@media (max-width: 360px) {
+  .hero-section h1 {
+    font-size: 1.6rem !important;
+  }
+  
+  .hero-section p {
+    font-size: 1rem !important;
+  }
+  
+  .logo {
+    font-size: 1.4rem;
+  }
+  
+  .section {
+    padding: 60px 4% !important;
+  }
+  
+  .section-title {
+    font-size: 1.6rem !important;
+  }
+  
+  .service-cards,
+  .product-grid {
+    grid-template-columns: 1fr !important;
+    gap: 20px;
+  }
+  
+  .card {
+    padding: 25px 20px;
+  }
+  
+  .testimonial-slider {
+    padding: 20px 15px;
+    margin: 30px 10px 0 !important;
+  }
+  
+  .footer-grid {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+  
+  .chat-box {
+    width: 260px !important;
+    left: -100px;
+  }
+}
+
+@media (min-width: 361px) and (max-width: 575px) {
+  .hero-section h1 {
+    font-size: 1.8rem;
+  }
+  
+  .service-cards {
+    grid-template-columns: 1fr;
+  }
+  
+  .footer-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .chat-box {
+    width: 280px;
+    left: -80px;
+  }
+}
+
+@media (min-width: 576px) and (max-width: 767px) {
+  .hero-section h1 {
+    font-size: 2.2rem;
+  }
+  
+  .service-cards {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  
+  .footer-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  
+  .chat-box {
+    width: 300px;
+    left: -50px;
+  }
+}
+
+@media (min-width: 768px) and (max-width: 991px) {
+  .hero-section h1 {
+    font-size: 2.5rem;
+  }
+  
+  .service-cards {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  
+  .footer-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  
+  #navbar nav ul li {
+    margin: 0 10px;
+  }
+}
+
+@media (min-width: 992px) and (max-width: 1199px) {
+  .service-cards {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  
+  #navbar nav ul li {
+    margin: 0 12px;
+  }
+}
+
+@media (max-width: 991px) {
+  .menu-toggle {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 44px;
+    height: 44px;
+  }
+  
+  #navbar nav {
+    position: fixed;
+    top: 100%;
+    right: 0;
+    width: 100%;
+    background: var(--dark-light);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+    transform: translateY(-100%);
+    opacity: 0;
+    visibility: hidden;
+    transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    border-top: 1px solid rgba(255, 215, 0, 0.1);
+  }
+  
+  #navbar nav.active {
+    transform: translateY(0);
+    opacity: 1;
+    visibility: visible;
+  }
+  
+  #navbar nav ul {
+    flex-direction: column;
+    padding: 20px;
+  }
+  
+  #navbar nav ul li {
+    margin: 8px 0;
+  }
+  
+  #navbar nav ul li a {
+    display: block;
+    padding: 12px 15px;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+  }
+  
+  #navbar nav ul li a:hover {
+    background: var(--gradient);
+    color: var(--dark);
+  }
+  
+  #navbar nav ul li a:after {
+    display: none;
+  }
+  
+  .slider-nav {
+    display: none;
+  }
+  
+  .login-btn {
+    margin: 10px 0;
+    text-align: center;
+    display: block;
+  }
+}
+
+@media (max-width: 767px) {
+  .testimonial-slide p {
+    font-size: 1.1rem;
+    padding: 0 10px;
+  }
+  
+  .client-info {
+    flex-direction: column;
+    text-align: center;
+    gap: 10px;
+  }
+}
+
+@media (max-width: 575px) {
+  .chat-widget {
+    bottom: 15px;
+    left: 15px;
+  }
+  
+  .chat-toggle {
+    width: 50px;
+    height: 50px;
+    font-size: 1.3rem;
+  }
+  
+  .chat-box {
+    bottom: 70px;
+  }
+}
+
+@media (min-width: 1400px) {
+  .hero-content {
+    max-width: 900px;
+  }
+  
+  .service-cards {
+    max-width: 1200px;
+    margin: 60px auto 0;
+  }
+  
+  .testimonial-slider {
+    max-width: 900px;
+  }
+}

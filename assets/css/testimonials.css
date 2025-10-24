@@ -1,0 +1,108 @@
+.testimonial-slider {
+  position: relative;
+  max-width: 800px;
+  margin: 50px auto 0;
+  background: var(--dark-light);
+  padding: 50px;
+  border-radius: 20px;
+  box-shadow: var(--shadow);
+  border: 1px solid rgba(255, 215, 0, 0.1);
+}
+
+.testimonial-slide {
+  display: none;
+  text-align: center;
+}
+
+.testimonial-slide.active {
+  display: block;
+  animation: fadeIn 0.8s ease;
+}
+
+.testimonial-slide p {
+  font-size: 1.3rem;
+  line-height: 1.8;
+  color: var(--text);
+  margin-bottom: 30px;
+  font-style: italic;
+  position: relative;
+}
+
+.testimonial-slide p:before,
+.testimonial-slide p:after {
+  content: '"';
+  font-size: 3rem;
+  color: var(--primary);
+  opacity: 0.3;
+  position: absolute;
+}
+
+.testimonial-slide p:before {
+  top: -20px;
+  right: -10px;
+}
+
+.testimonial-slide p:after {
+  bottom: -40px;
+  left: -10px;
+}
+
+.client-info {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+}
+
+.client-avatar {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  border: 3px solid var(--primary);
+  background-size: cover;
+  background-position: center;
+}
+
+.client-avatar-1 {
+  background-image: url('../images/customer-man.jpg');
+}
+
+.client-avatar-2 {
+  background-image: url('../images/customer2.jpg');
+
+}
+.client-info span {
+  font-weight: 600;
+  color: var(--primary);
+}
+
+.slider-nav {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: var(--gradient);
+  border: none;
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  color: var(--dark);
+  font-size: 1.2rem;
+  cursor: pointer;
+  transition: var(--transition);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.slider-nav:hover {
+  transform: translateY(-50%) scale(1.1);
+  box-shadow: 0 10px 25px rgba(255, 215, 0, 0.3);
+}
+
+.prev-btn {
+  right: -25px;
+}
+
+.next-btn {
+  left: -25px;
+}

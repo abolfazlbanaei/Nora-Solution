@@ -1,0 +1,114 @@
+#footer {
+  background: var(--darker);
+  color: var(--text);
+  padding: 70px 5% 30px;
+  border-top: 1px solid rgba(255, 215, 0, 0.1);
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 40px;
+  margin-bottom: 50px;
+}
+
+.footer-col h3 {
+  font-size: 1.3rem;
+  margin-bottom: 25px;
+  color: var(--primary);
+  position: relative;
+  display: inline-block;
+}
+
+.footer-col h3:after {
+  content: '';
+  position: absolute;
+  bottom: -8px;
+  right: 0;
+  width: 40px;
+  height: 3px;
+  background: var(--gradient);
+  border-radius: 2px;
+}
+
+.footer-col.about h3 i {
+  margin-left: 10px;
+  color: var(--primary);
+}
+
+.footer-col.about p {
+  color: var(--text-light);
+  line-height: 1.8;
+}
+
+.footer-col.links ul {
+  list-style: none;
+}
+
+.footer-col.links ul li {
+  margin-bottom: 12px;
+}
+
+.footer-col.links ul li a {
+  color: var(--text-light);
+  text-decoration: none;
+  transition: var(--transition);
+  position: relative;
+  padding-right: 15px;
+}
+
+.footer-col.links ul li a:before {
+  content: '›';
+  position: absolute;
+  right: 0;
+  top: 0;
+  transition: var(--transition);
+}
+
+.footer-col.links ul li a:hover {
+  color: var(--primary);
+  padding-right: 20px;
+}
+
+.footer-col.contact p {
+  color: var(--text-light);
+  margin-bottom: 15px;
+  display: flex;
+  align-items: center;
+}
+
+.footer-col.contact p i {
+  margin-left: 10px;
+  color: var(--primary);
+  width: 20px;
+}
+
+.footer-col.social a {
+  display: inline-block;
+  width: 45px;
+  height: 45px;
+  background: rgba(255, 215, 0, 0.1);
+  border-radius: 50%;
+  text-align: center;
+  line-height: 45px;
+  margin-left: 10px;
+  transition: var(--transition);
+  color: var(--primary);
+  font-size: 1.2rem;
+  border: 1px solid rgba(255, 215, 0, 0.2);
+}
+
+.footer-col.social a:hover {
+  background: var(--gradient);
+  color: var(--dark);
+  transform: translateY(-3px);
+  border-color: transparent;
+}
+
+.copyright {
+  text-align: center;
+  padding-top: 30px;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  color: var(--text-light);
+  font-size: 0.9rem;
+}
